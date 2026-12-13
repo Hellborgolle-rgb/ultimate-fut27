@@ -1,4 +1,4 @@
-const CACHE='uf27-v52';
+const CACHE='uf27-v53';
 const optional=['manifest.webmanifest','icon-192.png','icon-512.png',
   'sunset-stadium.mp3','calm-horizon.mp3','evening-lights.mp3'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
